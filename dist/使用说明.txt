@@ -1,0 +1,7 @@
+Git 与 GitHub 课堂材料（离线可用）
+
+1. 网页版：双击 index.html，按 F 全屏。空格或右方向键下一步，Esc 总览，S 看备注，D 进模拟器。
+2. PowerPoint 版：双击 Git与GitHub.pptx。平滑切换需要 PowerPoint 2019 或 Microsoft 365；更老的版本和 WPS 会退化成淡入淡出。
+3. .pptx 右下角的「在模拟器中打开」会打开同文件夹的 demo-*.html，再跳到 index.html 的对应场景。弹出安全提示时选允许打开。
+
+整套材料不需要联网，也不需要在这台电脑上安装 Git。
